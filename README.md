@@ -303,7 +303,7 @@ AI-generated assessments may contain inaccuracies or misunderstand context. Resu
 **Pati Srija**
 
 - GitHub: [@patisrija](https://github.com/patisrija)
-- Portfolio: [Portfolio Website](https://srijapati.github.io/portfolio/)
+- Portfolio: [Portfolio Website](https://patisrija.github.io/portfolio/)
 
 ---
 
